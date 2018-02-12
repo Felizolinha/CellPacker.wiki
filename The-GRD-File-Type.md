@@ -1,4 +1,3 @@
-# The GRD File Type
 <p align="center">
   <img src="https://gitlab.com/Felizolinha/Wiki-Images/raw/master/GRD-Icon.png" title="GRD File Icon"><br>
 <b>GRD Icon used by Adobe Photoshop CC</b>
