@@ -9,7 +9,7 @@
 ## What is it used for? (In Dead Cells)
 Currently, there is only one file using this extension, which is `deadcells.grd`
 
-This file stores the gradients used by the levels for coloring some of the visual effects *(which effects?)(proof needed)*.
+This file stores the gradients used by the levels for coloring some of the visual effects *(**Required extra info**: Which effects?)(proof needed)*.
 
 ![Examples of the gradients stored in this file.](https://image.prntscr.com/image/ZUUYsvGLQe6SvYK9-x1OXA.png)
 > The image above shows some of the gradients included in the file visualized in Adobe Photoshop CC.
