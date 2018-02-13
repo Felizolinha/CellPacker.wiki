@@ -11,7 +11,7 @@
 
 Currently, there are two files using this extension, which are `data.cdb` and `data.exported.cdb`.
 
-These files serve as **configuration files** for most of the game's content, ranging from item creation to map tile chunks for the procedural generation. *(Required extra info: What's the difference between each of the files? Do both of them need to be edited for changes to be applied?)*
+These files serve as **configuration files** for most of the game's content, ranging from item creation to map tile chunks for the procedural generation. *(**Required extra info**: What's the difference between each of the files? Do both of them need to be edited for changes to be applied?)*
 
 ![CastleDB being used to edit map tile's properties.](https://lh3.googleusercontent.com/QRvYgGeuYLRIQTsmyU7-xxFJW-iPFvZhRrleYPwG8OXUGPEG3IfsA2tqvfmd4sSEho-_0DD-8MS8hPp9_bF1XR5rKyJl0aIKjlvz2qCXwbGoGbkuVdHRCpi6tqVD4sJgl5owNU1P)
 > The image above shows CastleDB being used to edit map tile's properties. (Courtesy of [Gamasutra](https://www.gamasutra.com/blogs/SebastienBENARD/20170329/294642/Building_the_Level_Design_of_a_procedurally_generated_Metroidvania_a_hybrid_approach.php))
