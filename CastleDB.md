@@ -2,8 +2,6 @@
 # Download
 > [CastleDB Official Website](http://castledb.org/)
 
-***
-
 ## What is it?
 ### Why
 CastleDB is used to input structured static data.
