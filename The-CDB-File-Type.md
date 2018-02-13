@@ -7,7 +7,7 @@
 > CastleDB (http://castledb.org/)
 
 ## What is it used for? (In Dead Cells)
-> CastleDB is a light weight database written in Haxe with data composed of sheets.  It makes storing structured data extremely simple, much like working with an Excel spreadsheet and much simpler than a traditional database.  The resulting data is stored in JSON making it easily used in almost any game engine or programming language.   Most interestingly you can treat 2D game levels just like any other data using the built-in level editor. - [GameFromScratch](http://www.gamefromscratch.com/post/2015/11/14/CastleDB-A-Game-Database-A-Level-Editor-Its-Both.aspx)
+> **CastleDB** is a light weight database written in **Haxe** with data composed of sheets.  It makes storing structured data extremely simple, much like working with an Excel spreadsheet and much simpler than a traditional database. The resulting data is stored in JSON making it easily used in almost any game engine or programming language. Most interestingly you can treat **2D game levels** just like any other data using the built-in level editor. - [GameFromScratch](http://www.gamefromscratch.com/post/2015/11/14/CastleDB-A-Game-Database-A-Level-Editor-Its-Both.aspx)
 
 Currently, there are two files using this extension, which are `data.cdb` and `data.exported.cdb`.
 
