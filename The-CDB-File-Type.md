@@ -22,4 +22,4 @@ These files serve as **configuration files** for most of the game's content, ran
 > **CastleDB** can also be used to create **level tile chunks** using it's built-in tilemap editor. (Courtesy of [Gamasutra](https://www.gamasutra.com/blogs/SebastienBENARD/20170329/294642/Building_the_Level_Design_of_a_procedurally_generated_Metroidvania_a_hybrid_approach.php))
 
 ## Altering the file
-CDB files can be opened with **CastleDB** or edited directly as JSON.
+CDB files can be edited with **CastleDB** or edited directly as JSON.
