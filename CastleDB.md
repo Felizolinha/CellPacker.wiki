@@ -55,5 +55,5 @@ By analyzing their screenshots and the game files *(confirmation needed for the 
   * metaUpgrade
 
 ## Learning Resources
-* [CastleDB's Official Website](castledb.org)
+* [CastleDB's Official Website](http://castledb.org)
 * [CastleDB -- A Game Database? A Level Editor? It’s Both (A GameFromScratch Tutorial)](http://www.gamefromscratch.com/post/2015/11/14/CastleDB-A-Game-Database-A-Level-Editor-Its-Both.aspx)
