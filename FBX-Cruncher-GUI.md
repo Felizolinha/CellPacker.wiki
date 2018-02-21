@@ -7,6 +7,10 @@ Not available yet.
 ## What is it?
 It is a program made by Motion Twin, developed to render a 3D mesh(in .fbx format) in a really small size, without anti-aliasing. [[1]](https://www.gamasutra.com/view/news/313026/Art_Design_Deep_Dive_Using_a_3D_pipeline_for_2D_animation_in_Dead_Cells.php)
 
+##How Dead Cells uses it
+
+Dead Cell' 2D sprites are generated, using FBX Cruncher GUI, from 3D models.
+
 ![3D Animation](https://www.gamasutra.com/db_area/images/news/312469/1_Model3DS.gif)
 > 3D Animation made with 3DS Max
 
