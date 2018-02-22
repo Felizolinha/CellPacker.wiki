@@ -1,4 +1,5 @@
-![Animated FBX Cruncher GUI](https://www.gamasutra.com/db_area/images/news/312469/2_Cruncher.gif)
+![Animated FBX Cruncher GUI](https://www.gamasutra.com/db_area/images/news/312469/8_Move.gif)
+> Dead Cells using sprites generated with FBX Cruncher GUI
 ## Download
 Not available yet.
 ### Possible alternatives
