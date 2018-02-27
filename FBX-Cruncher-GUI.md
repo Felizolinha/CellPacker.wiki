@@ -10,7 +10,7 @@ It is a program made by Motion Twin, developed to render a 3D mesh(in .fbx forma
 
 ## How Dead Cells uses it
 
-Dead Cell' 2D sprites are generated, using FBX Cruncher GUI, from 3D models.
+Dead Cells' 2D sprites and normal maps are generated, using FBX Cruncher GUI, from 3D models.
 
 ![3D Animation](https://www.gamasutra.com/db_area/images/news/312469/1_Model3DS.gif)
 > 3D Animation made with 3DS Max
